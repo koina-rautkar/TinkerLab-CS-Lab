@@ -1,0 +1,16 @@
+/* EXTERNAL CSS */
+body { font-family: Verdana; background-color: #fff5f7; color: #333; margin: 0; }
+header { background-color: white; padding: 20px; text-align: center; border-bottom: 3px solid #f4a6b8; }
+footer { background-color: #d6336c; color: white; padding: 15px; text-align: center; }
+section { max-width: 900px; margin: 0 auto; padding: 25px 20px; }
+a { color: #d6336c; text-decoration: none; font-weight: bold; }
+
+/* Flexbox: menu in a row */
+.container { display: flex; justify-content: center; flex-wrap: wrap; }
+.tab { flex: 1; max-width: 150px; padding: 10px; margin: 8px; background-color: #ffe3ea; border-radius: 20px; text-align: center; }
+
+/* Media query: stack menu on small screens */
+@media (max-width: 600px) {
+    .container { flex-direction: column; align-items: center; }
+    .tab { width: 70%; }
+}

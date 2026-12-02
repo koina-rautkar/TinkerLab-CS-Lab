@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Programming World</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        .box { flex: 1; padding: 20px; margin: 10px; background-color: white; border: 2px solid #ffc2d1; border-radius: 15px; text-align: center; }
+        h2 { color: #d6336c; text-align: center; }
+        ul { background-color: white; border: 2px solid #ffc2d1; border-radius: 15px; padding: 15px 15px 15px 40px; }
+
+        @media (max-width: 600px) {
+            .cards { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <!-- Inline CSS -->
+        <h1 style="color: #d6336c; font-size: 36px;">Programming World</h1>
+
+        <p>Learn. Code. Build.</p>
+        <nav class="container">
+            <div class="tab"><a href="#home">Home</a></div>
+            <div class="tab"><a href="#about">About</a></div>
+            <div class="tab"><a href="#contact">Contact</a></div>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Top Programming Languages</h2>
+        <div class="container cards">
+            <div class="box"><h3 style="color: #d6336c;">Python</h3><p>Simple and great for AI and data science.</p></div>
+            <div class="box"><h3 style="color: #d6336c;">Java</h3><p>Used for apps, games and big systems.</p></div>
+            <div class="box"><h3 style="color: #d6336c;">C++</h3><p>Fast and powerful, loved by game developers.</p></div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>Why Learn Coding?</h2>
+        <ul>
+            <li>Build your own games and websites</li>
+            <li>Solve problems creatively</li>
+            <li>Get great career opportunities</li>
+        </ul>
+        <p style="text-align: center; color: #888;">Resize the window to see this page respond!</p>
+    </section>
+
+    <footer id="contact">&copy; 2026 Programming World | hello@programmingworld.com</footer>
+</body>
+</html>
